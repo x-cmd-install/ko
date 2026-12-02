@@ -1,0 +1,131 @@
+about:
+  description: "Build and deploy Go applications"
+  license: Apache-2.0
+  homepage: https://ko.build
+  head: 2d14517
+  archived: false
+  latestVersion: "v0.19.1"
+  latestRelease: "v0.19.1"
+  latestPrerelease: "v0.15.3"
+  collectedAt: 2026-12-02T22:23:40Z
+timeline:
+  created: 2019-03-21
+  lastCommit: 2026-12-02
+  lastVersion: 2026-06-29
+  lastRelease: 2026-06-29
+  lastPrerelease: 2024-05-16
+popularity:
+  star: 8598
+  watcher: 39
+  fork: 461
+  release: 40
+  contributor: 119
+  pullRequest: 1366
+  issue: 433
+language:
+  Go: 439419
+  Shell: 8345
+totalBytes: 447764
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 0
+    mergedPR: 10
+    openPR: 3
+    closedIssue: 3
+    openIssue: 0
+    commit: 18
+  last60d:
+    since: 2026-10-03
+    release: 0
+    mergedPR: 17
+    openPR: 7
+    closedIssue: 4
+    openIssue: 0
+    commit: 29
+  last90d:
+    since: 2026-09-03
+    release: 0
+    mergedPR: 19
+    openPR: 7
+    closedIssue: 6
+    openIssue: 0
+    commit: 31
+  last180d:
+    since: 2026-06-05
+    release: 2
+    mergedPR: 46
+    openPR: 11
+    closedIssue: 9
+    openIssue: 1
+    commit: 61
+  last360d:
+    since: 2025-12-07
+    release: 3
+    mergedPR: 105
+    openPR: 12
+    closedIssue: 20
+    openIssue: 1
+    commit: 137
+  last720d:
+    since: 2024-12-12
+    release: 4
+    mergedPR: 172
+    openPR: 12
+    closedIssue: 39
+    openIssue: 1
+    commit: 276
+total:
+  release: 40
+  mergedPR: 1050
+  openPR: 15
+  closedIssue: 397
+  openIssue: 36
+  commit: 1466
+---
+path: /home/runner/.x-repo/github.com/ko-build/ko
+collectedAt: 2026-12-02T22:23:50Z
+loc:
+  Go:
+    code: 10977
+    comments: 2470
+    blanks: 1719
+    files: 99
+  Svg:
+    code: 742
+    comments: 1
+    blanks: 1
+    files: 4
+  Sh:
+    code: 115
+    comments: 72
+    blanks: 47
+    files: 5
+  Yaml:
+    code: 98
+    comments: 29
+    blanks: 7
+    files: 4
+  Html:
+    code: 10
+    comments: 0
+    blanks: 2
+    files: 2
+  Markdown:
+    code: 0
+    comments: 1136
+    blanks: 506
+    files: 35
+  Text:
+    code: 0
+    comments: 28
+    blanks: 1
+    files: 3
+total:
+  code: 12139
+  comments: 3746
+  blanks: 2308
+  files: 152
+---
+
+---
