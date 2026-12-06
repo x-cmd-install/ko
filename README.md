@@ -48,12 +48,12 @@ Total: **11,959** lines of code across **114** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 13 | 2 | 3 | 0 | 22 |
-| last60d | 2026-10-06 | 0 | 20 | 6 | 4 | 0 | 33 |
-| 90d | 2026-09-06 | 0 | 22 | 6 | 6 | 0 | 35 |
-| last180d | 2026-06-08 | 2 | 47 | 10 | 9 | 1 | 65 |
-| 360d | 2025-12-10 | 3 | 106 | 11 | 19 | 1 | 141 |
-| last720d | 2024-12-15 | 4 | 174 | 11 | 39 | 1 | 274 |
+| 30d | 2026-11-06 | 0 | 13 | 2 | 3 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 15 | 6 | 4 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 22 | 6 | 6 | 0 | 0 |
+| last180d | 2026-06-09 | 2 | 47 | 10 | 9 | 1 | 0 |
+| 360d | 2025-12-11 | 3 | 106 | 11 | 19 | 1 | 0 |
+| last720d | 2024-12-16 | 4 | 174 | 11 | 39 | 1 | 274 |
 
 ## Release assets
 
@@ -86,6 +86,17 @@ Total: **11,959** lines of code across **114** files in the top 5 languages.
 | [ko_Windows_x86_64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_Windows_x86_64.tar.gz) | 12.1 MiB | `native/win/x64` |
 | [multiple.intoto.jsonl](https://github.com/ko-build/ko/releases/download/v0.19.1/multiple.intoto.jsonl) | 24.8 KiB | `other` |
 
+## Distribution status
+
+Reported by **20** distros on [repology.org](https://repology.org/project/ko). **10** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.19.1` | ✅ latest |
+| Homebrew | `0.19.1` | ✅ latest |
+| Nix unstable | `0.19.1` | ✅ latest |
+| Alpine edge | `0.17.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for ko lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ko` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +106,4 @@ Install metadata for ko lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:49:05Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:36:18Z._
