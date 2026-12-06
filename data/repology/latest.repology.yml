@@ -192,7 +192,7 @@
     - developerguyn@gmail.com
   licenses:
     - Apache-2.0
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: ko
   visiblename: ko
   version: 0.19.1
@@ -206,15 +206,18 @@
     - developerguyn@gmail.com
   licenses:
     - Apache-2.0
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: ko
-  binname: ko
   visiblename: ko
   version: 0.19.1
-  origversion: 0.19.1-1
+  origversion: null
   status: newest
-  summary: Build and deploy Go container images
+  summary: Build and deploy Go applications
+  maintainers:
+    - nickcao@nichi.co
+    - hello+nixpkgs@j-k.io
+    - vincent@sbr.pm
+    - developerguyn@gmail.com
   licenses:
     - Apache-2.0
 - repo: scoop
