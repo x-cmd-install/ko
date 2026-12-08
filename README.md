@@ -14,11 +14,11 @@ x install ko
 
 ## Code insight
 
-Total: **11,959** lines of code across **114** files in the top 5 languages.
+Total: **11,950** lines of code across **114** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 10,994 | 2,470 | 1,721 | 99 |
+| Go | 10,985 | 2,474 | 1,721 | 99 |
 | Svg | 742 | 1 | 1 | 4 |
 | Sh | 115 | 72 | 47 | 5 |
 | Yaml | 98 | 29 | 7 | 4 |
@@ -33,27 +33,27 @@ Total: **11,959** lines of code across **114** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.19.1` (2026-06-29)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-08
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 8,598 · **Forks**: 461 · **Open issues**: 433 · **Contributors**: 119
+- **Stars**: 8,601 · **Forks**: 463 · **Open issues**: 434 · **Contributors**: 121
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 1053 · **Open PRs**: 14 · **Closed issues**: 397 · **Open issues**: 36 · **Commits**: 1470
+- **Releases**: 40 · **Merged PRs**: 1055 · **Open PRs**: 14 · **Closed issues**: 398 · **Open issues**: 36 · **Commits**: 1472
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 13 | 2 | 3 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 15 | 6 | 4 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 22 | 6 | 6 | 0 | 0 |
-| last180d | 2026-06-09 | 2 | 47 | 10 | 9 | 1 | 0 |
-| 360d | 2025-12-11 | 3 | 106 | 11 | 19 | 1 | 0 |
-| last720d | 2024-12-16 | 4 | 174 | 11 | 39 | 1 | 274 |
+| 30d | 2026-11-08 | 0 | 15 | 2 | 4 | 0 | 24 |
+| last60d | 2026-10-09 | 0 | 15 | 6 | 5 | 0 | 24 |
+| 90d | 2026-09-09 | 0 | 24 | 6 | 7 | 0 | 37 |
+| last180d | 2026-06-11 | 2 | 49 | 10 | 10 | 1 | 67 |
+| 360d | 2025-12-13 | 3 | 107 | 10 | 20 | 1 | 139 |
+| last720d | 2024-12-18 | 4 | 174 | 11 | 40 | 1 | 274 |
 
 ## Release assets
 
@@ -86,17 +86,6 @@ Total: **11,959** lines of code across **114** files in the top 5 languages.
 | [ko_Windows_x86_64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_Windows_x86_64.tar.gz) | 12.1 MiB | `native/win/x64` |
 | [multiple.intoto.jsonl](https://github.com/ko-build/ko/releases/download/v0.19.1/multiple.intoto.jsonl) | 24.8 KiB | `other` |
 
-## Distribution status
-
-Reported by **20** distros on [repology.org](https://repology.org/project/ko). **10** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.19.1` | ✅ latest |
-| Homebrew | `0.19.1` | ✅ latest |
-| Nix unstable | `0.19.1` | ✅ latest |
-| Alpine edge | `0.17.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for ko lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ko` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -106,4 +95,4 @@ Install metadata for ko lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:36:18Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:07:48Z._
