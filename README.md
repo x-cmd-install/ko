@@ -33,7 +33,7 @@ Total: **12,003** lines of code across **115** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.19.1` (2026-06-29)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-14
 - **Assets in release**: 26
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **12,003** lines of code across **115** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 1056 · **Open PRs**: 17 · **Closed issues**: 398 · **Open issues**: 36 · **Commits**: 1473
+- **Releases**: 40 · **Merged PRs**: 1058 · **Open PRs**: 15 · **Closed issues**: 398 · **Open issues**: 36 · **Commits**: 1475
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 16 | 6 | 4 | 0 | 24 |
-| last60d | 2026-10-14 | 0 | 16 | 9 | 5 | 0 | 25 |
-| 90d | 2026-09-14 | 0 | 25 | 10 | 7 | 0 | 38 |
-| last180d | 2026-06-16 | 2 | 50 | 13 | 10 | 1 | 68 |
-| 360d | 2025-12-18 | 2 | 108 | 13 | 19 | 1 | 140 |
-| last720d | 2024-12-23 | 4 | 174 | 14 | 40 | 1 | 271 |
+| 30d | 2026-11-14 | 0 | 17 | 4 | 4 | 0 | 26 |
+| last60d | 2026-10-15 | 0 | 18 | 7 | 5 | 0 | 27 |
+| 90d | 2026-09-15 | 0 | 27 | 8 | 7 | 0 | 40 |
+| last180d | 2026-06-17 | 2 | 52 | 11 | 10 | 1 | 70 |
+| 360d | 2025-12-19 | 2 | 110 | 11 | 19 | 1 | 142 |
+| last720d | 2024-12-24 | 4 | 176 | 12 | 40 | 1 | 273 |
 
 ## Release assets
 
@@ -86,17 +86,6 @@ Total: **12,003** lines of code across **115** files in the top 5 languages.
 | [ko_Windows_x86_64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_Windows_x86_64.tar.gz) | 12.1 MiB | `native/win/x64` |
 | [multiple.intoto.jsonl](https://github.com/ko-build/ko/releases/download/v0.19.1/multiple.intoto.jsonl) | 24.8 KiB | `other` |
 
-## Distribution status
-
-Reported by **20** distros on [repology.org](https://repology.org/project/ko). **10** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.19.1` | ✅ latest |
-| Homebrew | `0.19.1` | ✅ latest |
-| Nix unstable | `0.19.1` | ✅ latest |
-| Alpine edge | `0.17.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for ko lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ko` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -106,4 +95,4 @@ Install metadata for ko lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:43:52Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:51:26Z._
