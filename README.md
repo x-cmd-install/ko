@@ -14,11 +14,11 @@ x install ko
 
 ## Code insight
 
-Total: **12,003** lines of code across **115** files in the top 5 languages.
+Total: **12,090** lines of code across **115** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 11,038 | 2,487 | 1,726 | 100 |
+| Go | 11,125 | 2,487 | 1,732 | 100 |
 | Svg | 742 | 1 | 1 | 4 |
 | Sh | 115 | 72 | 47 | 5 |
 | Yaml | 98 | 29 | 7 | 4 |
@@ -32,59 +32,58 @@ Total: **12,003** lines of code across **115** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.19.1` (2026-06-29)
-- **Last commit**: 2026-12-14
-- **Assets in release**: 26
+- **Latest**: `v0.19.2` (2026-12-15)
+- **Last commit**: 2026-12-15
+- **Assets in release**: 25
 
 ## Popularity
 
-- **Stars**: 8,602 · **Forks**: 465 · **Open issues**: 434 · **Contributors**: 121
+- **Stars**: 8,603 · **Forks**: 465 · **Open issues**: 435 · **Contributors**: 122
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 1058 · **Open PRs**: 15 · **Closed issues**: 398 · **Open issues**: 36 · **Commits**: 1475
+- **Releases**: 41 · **Merged PRs**: 1059 · **Open PRs**: 15 · **Closed issues**: 399 · **Open issues**: 36 · **Commits**: 1476
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 17 | 4 | 4 | 0 | 26 |
-| last60d | 2026-10-15 | 0 | 18 | 7 | 5 | 0 | 27 |
-| 90d | 2026-09-15 | 0 | 27 | 8 | 7 | 0 | 40 |
-| last180d | 2026-06-17 | 2 | 52 | 11 | 10 | 1 | 70 |
-| 360d | 2025-12-19 | 2 | 110 | 11 | 19 | 1 | 142 |
-| last720d | 2024-12-24 | 4 | 176 | 12 | 40 | 1 | 273 |
+| 30d | 2026-11-15 | 1 | 18 | 4 | 5 | 0 | 27 |
+| last60d | 2026-10-16 | 1 | 19 | 7 | 6 | 0 | 28 |
+| 90d | 2026-09-16 | 1 | 28 | 8 | 8 | 0 | 41 |
+| last180d | 2026-06-18 | 3 | 53 | 11 | 11 | 1 | 71 |
+| 360d | 2025-12-20 | 3 | 111 | 11 | 20 | 1 | 143 |
+| last720d | 2024-12-25 | 5 | 177 | 12 | 41 | 1 | 274 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/ko-build/ko/releases/download/v0.19.1/checksums.txt) | 2.2 KiB | `other` |
-| [ko_0.19.1_Darwin_arm64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_0.19.1_Darwin_arm64.tar.gz) | 11.1 MiB | `native/darwin/arm64` |
-| [ko_0.19.1_Darwin_x86_64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_0.19.1_Darwin_x86_64.tar.gz) | 12.1 MiB | `native/darwin/x64` |
-| [ko_0.19.1_Linux_arm64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_0.19.1_Linux_arm64.tar.gz) | 10.6 MiB | `native/linux/arm64` |
-| [ko_0.19.1_Linux_i386.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_0.19.1_Linux_i386.tar.gz) | 11.0 MiB | `native/linux/x86` |
-| [ko_0.19.1_Linux_mips64le.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_0.19.1_Linux_mips64le.tar.gz) | 9.9 MiB | `native/unknown` |
-| [ko_0.19.1_Linux_ppc64le.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_0.19.1_Linux_ppc64le.tar.gz) | 10.6 MiB | `native/unknown` |
-| [ko_0.19.1_Linux_riscv64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_0.19.1_Linux_riscv64.tar.gz) | 11.1 MiB | `native/linux/riscv64` |
-| [ko_0.19.1_Linux_s390x.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_0.19.1_Linux_s390x.tar.gz) | 11.3 MiB | `native/unknown` |
-| [ko_0.19.1_Linux_x86_64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_0.19.1_Linux_x86_64.tar.gz) | 11.8 MiB | `native/linux/x64` |
-| [ko_0.19.1_Windows_arm64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_0.19.1_Windows_arm64.tar.gz) | 10.7 MiB | `native/win/arm64` |
-| [ko_0.19.1_Windows_i386.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_0.19.1_Windows_i386.tar.gz) | 11.5 MiB | `native/win/x64` |
-| [ko_0.19.1_Windows_x86_64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_0.19.1_Windows_x86_64.tar.gz) | 12.1 MiB | `native/win/x64` |
-| [ko_Darwin_arm64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_Darwin_arm64.tar.gz) | 11.1 MiB | `native/darwin/arm64` |
-| [ko_Darwin_x86_64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_Darwin_x86_64.tar.gz) | 12.1 MiB | `native/darwin/x64` |
-| [ko_Linux_arm64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_Linux_arm64.tar.gz) | 10.6 MiB | `native/linux/arm64` |
-| [ko_Linux_i386.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_Linux_i386.tar.gz) | 11.0 MiB | `native/linux/x86` |
-| [ko_Linux_mips64le.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_Linux_mips64le.tar.gz) | 9.9 MiB | `native/unknown` |
-| [ko_Linux_ppc64le.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_Linux_ppc64le.tar.gz) | 10.6 MiB | `native/unknown` |
-| [ko_Linux_riscv64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_Linux_riscv64.tar.gz) | 11.1 MiB | `native/linux/riscv64` |
-| [ko_Linux_s390x.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_Linux_s390x.tar.gz) | 11.3 MiB | `native/unknown` |
-| [ko_Linux_x86_64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_Linux_x86_64.tar.gz) | 11.8 MiB | `native/linux/x64` |
-| [ko_Windows_arm64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_Windows_arm64.tar.gz) | 10.7 MiB | `native/win/arm64` |
-| [ko_Windows_i386.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_Windows_i386.tar.gz) | 11.5 MiB | `native/win/x64` |
-| [ko_Windows_x86_64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.1/ko_Windows_x86_64.tar.gz) | 12.1 MiB | `native/win/x64` |
-| [multiple.intoto.jsonl](https://github.com/ko-build/ko/releases/download/v0.19.1/multiple.intoto.jsonl) | 24.8 KiB | `other` |
+| [checksums.txt](https://github.com/ko-build/ko/releases/download/v0.19.2/checksums.txt) | 2.2 KiB | `other` |
+| [ko_0.19.2_Darwin_arm64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Darwin_arm64.tar.gz) | 12.4 MiB | `native/darwin/arm64` |
+| [ko_0.19.2_Darwin_x86_64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Darwin_x86_64.tar.gz) | 13.5 MiB | `native/darwin/x64` |
+| [ko_0.19.2_Linux_arm64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Linux_arm64.tar.gz) | 11.9 MiB | `native/linux/arm64` |
+| [ko_0.19.2_Linux_i386.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Linux_i386.tar.gz) | 12.4 MiB | `native/linux/x86` |
+| [ko_0.19.2_Linux_mips64le.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Linux_mips64le.tar.gz) | 11.2 MiB | `native/unknown` |
+| [ko_0.19.2_Linux_ppc64le.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Linux_ppc64le.tar.gz) | 11.9 MiB | `native/unknown` |
+| [ko_0.19.2_Linux_riscv64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Linux_riscv64.tar.gz) | 12.4 MiB | `native/linux/riscv64` |
+| [ko_0.19.2_Linux_s390x.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Linux_s390x.tar.gz) | 12.6 MiB | `native/unknown` |
+| [ko_0.19.2_Linux_x86_64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Linux_x86_64.tar.gz) | 13.2 MiB | `native/linux/x64` |
+| [ko_0.19.2_Windows_arm64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Windows_arm64.tar.gz) | 12.0 MiB | `native/win/arm64` |
+| [ko_0.19.2_Windows_i386.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Windows_i386.tar.gz) | 13.0 MiB | `native/win/x64` |
+| [ko_0.19.2_Windows_x86_64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Windows_x86_64.tar.gz) | 13.5 MiB | `native/win/x64` |
+| [ko_Darwin_arm64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Darwin_arm64.tar.gz) | 12.4 MiB | `native/darwin/arm64` |
+| [ko_Darwin_x86_64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Darwin_x86_64.tar.gz) | 13.5 MiB | `native/darwin/x64` |
+| [ko_Linux_arm64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Linux_arm64.tar.gz) | 11.9 MiB | `native/linux/arm64` |
+| [ko_Linux_i386.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Linux_i386.tar.gz) | 12.4 MiB | `native/linux/x86` |
+| [ko_Linux_mips64le.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Linux_mips64le.tar.gz) | 11.2 MiB | `native/unknown` |
+| [ko_Linux_ppc64le.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Linux_ppc64le.tar.gz) | 11.9 MiB | `native/unknown` |
+| [ko_Linux_riscv64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Linux_riscv64.tar.gz) | 12.4 MiB | `native/linux/riscv64` |
+| [ko_Linux_s390x.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Linux_s390x.tar.gz) | 12.6 MiB | `native/unknown` |
+| [ko_Linux_x86_64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Linux_x86_64.tar.gz) | 13.2 MiB | `native/linux/x64` |
+| [ko_Windows_arm64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Windows_arm64.tar.gz) | 12.0 MiB | `native/win/arm64` |
+| [ko_Windows_i386.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Windows_i386.tar.gz) | 13.0 MiB | `native/win/x64` |
+| [ko_Windows_x86_64.tar.gz](https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Windows_x86_64.tar.gz) | 13.5 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -95,4 +94,4 @@ Install metadata for ko lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:51:26Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:20:01Z._
