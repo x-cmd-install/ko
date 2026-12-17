@@ -33,27 +33,27 @@ Total: **12,090** lines of code across **115** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.19.2` (2026-12-15)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-17
 - **Assets in release**: 25
 
 ## Popularity
 
-- **Stars**: 8,604 · **Forks**: 465 · **Open issues**: 435 · **Contributors**: 122
+- **Stars**: 8,607 · **Forks**: 465 · **Open issues**: 435 · **Contributors**: 122
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 1059 · **Open PRs**: 15 · **Closed issues**: 399 · **Open issues**: 36 · **Commits**: 1476
+- **Releases**: 41 · **Merged PRs**: 1060 · **Open PRs**: 14 · **Closed issues**: 399 · **Open issues**: 36 · **Commits**: 1477
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 18 | 4 | 5 | 0 | 27 |
-| last60d | 2026-10-17 | 1 | 19 | 7 | 6 | 0 | 28 |
-| 90d | 2026-09-17 | 1 | 28 | 8 | 8 | 0 | 41 |
-| last180d | 2026-06-19 | 3 | 52 | 11 | 11 | 1 | 71 |
-| 360d | 2025-12-21 | 3 | 111 | 11 | 20 | 1 | 143 |
-| last720d | 2024-12-26 | 5 | 177 | 12 | 41 | 1 | 274 |
+| 30d | 2026-11-17 | 1 | 19 | 4 | 5 | 0 | 28 |
+| last60d | 2026-10-18 | 1 | 20 | 6 | 6 | 0 | 29 |
+| 90d | 2026-09-18 | 1 | 29 | 8 | 8 | 0 | 42 |
+| last180d | 2026-06-20 | 3 | 53 | 10 | 11 | 1 | 72 |
+| 360d | 2025-12-22 | 3 | 112 | 10 | 20 | 1 | 144 |
+| last720d | 2024-12-27 | 5 | 178 | 11 | 41 | 1 | 275 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for ko lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:33:33Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:44:57Z._
