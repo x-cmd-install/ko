@@ -1,3 +1,81 @@
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: ko
+  binname: ko
+  visiblename: ko
+  version: 0.19.1
+  origversion: 0.19.1-1
+  status: outdated
+  summary: Build and deploy Go container images
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: ko
+  binname: ko
+  visiblename: ko
+  version: 0.19.1
+  origversion: 0.19.1-1
+  status: outdated
+  summary: Build and deploy Go container images
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_05
+  srcname: ko
+  visiblename: ko
+  version: 0.15.4
+  origversion: null
+  status: outdated
+  summary: Build and deploy Go applications on Kubernetes
+  maintainers:
+    - nickcao@nichi.co
+    - hello+nixpkgs@j-k.io
+    - vincent@sbr.pm
+    - developerguyn@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_11
+  srcname: ko
+  visiblename: ko
+  version: 0.15.4
+  origversion: null
+  status: outdated
+  summary: Build and deploy Go applications on Kubernetes
+  maintainers:
+    - nickcao@nichi.co
+    - hello+nixpkgs@j-k.io
+    - vincent@sbr.pm
+    - developerguyn@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: ko
+  visiblename: ko
+  version: 0.18.0
+  origversion: null
+  status: outdated
+  summary: Build and deploy Go applications
+  maintainers:
+    - nickcao@nichi.co
+    - hello+nixpkgs@j-k.io
+    - vincent@sbr.pm
+    - developerguyn@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: macports
+  srcname: devel/ko
+  binname: ko
+  visiblename: ko
+  version: 0.19.1
+  origversion: null
+  status: outdated
+  summary: Build and deploy Go applications
+  maintainers:
+    - herbygillot@github
+  licenses:
+    - Apache-2
+  categories:
+    - devel
 - repo: alpine_edge
   subrepo: testing
   srcname: ko
@@ -57,14 +135,14 @@
   visiblename: ko
   version: 0.19.1
   origversion: 0.19.1-1
-  status: newest
+  status: outdated
   summary: Build and deploy Go container images
   licenses:
     - Apache-2.0
 - repo: homebrew
   srcname: ko
   visiblename: ko
-  version: 0.19.1
+  version: 0.19.2
   origversion: null
   status: newest
   summary: Build and deploy Go applications on Kubernetes
@@ -75,20 +153,6 @@
   origversion: null
   status: rolling
   summary: Build and deploy Go applications on Kubernetes
-- repo: macports
-  srcname: devel/ko
-  binname: ko
-  visiblename: ko
-  version: 0.19.1
-  origversion: null
-  status: newest
-  summary: Build and deploy Go applications
-  maintainers:
-    - herbygillot@github
-  licenses:
-    - Apache-2
-  categories:
-    - devel
 - repo: manjaro_stable
   subrepo: extra
   srcname: ko
@@ -96,72 +160,8 @@
   visiblename: ko
   version: 0.19.1
   origversion: 0.19.1-1
-  status: newest
-  summary: Build and deploy Go container images
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: ko
-  binname: ko
-  visiblename: ko
-  version: 0.19.1
-  origversion: 0.19.1-1
-  status: newest
-  summary: Build and deploy Go container images
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: ko
-  binname: ko
-  visiblename: ko
-  version: 0.19.1
-  origversion: 0.19.1-1
-  status: newest
-  summary: Build and deploy Go container images
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_05
-  srcname: ko
-  visiblename: ko
-  version: 0.15.4
-  origversion: null
   status: outdated
-  summary: Build and deploy Go applications on Kubernetes
-  maintainers:
-    - nickcao@nichi.co
-    - hello+nixpkgs@j-k.io
-    - vincent@sbr.pm
-    - developerguyn@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_11
-  srcname: ko
-  visiblename: ko
-  version: 0.15.4
-  origversion: null
-  status: outdated
-  summary: Build and deploy Go applications on Kubernetes
-  maintainers:
-    - nickcao@nichi.co
-    - hello+nixpkgs@j-k.io
-    - vincent@sbr.pm
-    - developerguyn@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: ko
-  visiblename: ko
-  version: 0.18.0
-  origversion: null
-  status: outdated
-  summary: Build and deploy Go applications
-  maintainers:
-    - nickcao@nichi.co
-    - hello+nixpkgs@j-k.io
-    - vincent@sbr.pm
-    - developerguyn@gmail.com
+  summary: Build and deploy Go container images
   licenses:
     - Apache-2.0
 - repo: nix_stable_25_11
@@ -197,7 +197,7 @@
   visiblename: ko
   version: 0.19.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Build and deploy Go applications
   maintainers:
     - nickcao@nichi.co
@@ -211,7 +211,7 @@
   visiblename: ko
   version: 0.19.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Build and deploy Go applications
   maintainers:
     - nickcao@nichi.co
@@ -224,7 +224,7 @@
   subrepo: main
   binname: ko
   visiblename: ko
-  version: 0.19.1
+  version: 0.19.2
   origversion: null
   status: newest
   licenses:
@@ -232,7 +232,7 @@
 - repo: t2
   srcname: ko
   visiblename: ko
-  version: 0.19.1
+  version: 0.19.2
   origversion: null
   status: newest
   summary: Build containers from go projects
