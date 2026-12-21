@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2228,
       "digest": "sha256:d29f292e77941d05a1984d710cd641553691c0a87d3750eed4277c579c40f4d7",
-      "download_count": 427,
+      "download_count": 608,
       "created_at": "2026-12-15T13:54:30Z",
       "updated_at": "2026-12-15T13:54:30Z",
       "browser_download_url": "https://github.com/ko-build/ko/releases/download/v0.19.2/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 13035713,
       "digest": "sha256:f45e8826bceb0c90ae8a423b20e333e7724147fd1ff394088c07dad27a2309ca",
-      "download_count": 153,
+      "download_count": 198,
       "created_at": "2026-12-15T13:54:24Z",
       "updated_at": "2026-12-15T13:54:25Z",
       "browser_download_url": "https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Darwin_arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 14151042,
       "digest": "sha256:649a9803d32d24a31642f4af2bbf4226f53ae3e66ddc5ba3c373e642de36c1dd",
-      "download_count": 103,
+      "download_count": 133,
       "created_at": "2026-12-15T13:54:24Z",
       "updated_at": "2026-12-15T13:54:25Z",
       "browser_download_url": "https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Darwin_x86_64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 12426260,
       "digest": "sha256:fbc3b2cd37ada3938ac6c7ad6e797d36a1c6e70ec5a6eda633536d8e06c83cc4",
-      "download_count": 5230,
+      "download_count": 5479,
       "created_at": "2026-12-15T13:54:20Z",
       "updated_at": "2026-12-15T13:54:21Z",
       "browser_download_url": "https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Linux_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 12984214,
       "digest": "sha256:6b42860845c93324679f69e294434e95cecad3a69568234858fc99d83ebb3211",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-15T13:54:22Z",
       "updated_at": "2026-12-15T13:54:23Z",
       "browser_download_url": "https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Linux_i386.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 13809264,
       "digest": "sha256:2ef517e70f5a9cfc5479f2ad1e0a81616c1b2353f60104332a59d8a7fffdfac9",
-      "download_count": 21120,
+      "download_count": 24155,
       "created_at": "2026-12-15T13:54:20Z",
       "updated_at": "2026-12-15T13:54:21Z",
       "browser_download_url": "https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Linux_x86_64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 12570030,
       "digest": "sha256:de3c8cc5bfa574952282b2df87bc36aa0bf64d30bdfff070dc058b374e09f79a",
-      "download_count": 87,
+      "download_count": 115,
       "created_at": "2026-12-15T13:54:20Z",
       "updated_at": "2026-12-15T13:54:21Z",
       "browser_download_url": "https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Windows_arm64.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 13603071,
       "digest": "sha256:47f00e6e5eeb84b982922c46fd7e7a9184f56912d94b3f46db36ccaf97fd5a51",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-12-15T13:54:24Z",
       "updated_at": "2026-12-15T13:54:25Z",
       "browser_download_url": "https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Windows_i386.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 14186299,
       "digest": "sha256:e2f8c724cda00032053bfbffbc87f73a209d40180c8e7ba01124a8fddadc7240",
-      "download_count": 111,
+      "download_count": 149,
       "created_at": "2026-12-15T13:54:20Z",
       "updated_at": "2026-12-15T13:54:21Z",
       "browser_download_url": "https://github.com/ko-build/ko/releases/download/v0.19.2/ko_0.19.2_Windows_x86_64.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 13035713,
       "digest": "sha256:f45e8826bceb0c90ae8a423b20e333e7724147fd1ff394088c07dad27a2309ca",
-      "download_count": 184,
+      "download_count": 201,
       "created_at": "2026-12-15T13:54:29Z",
       "updated_at": "2026-12-15T13:54:30Z",
       "browser_download_url": "https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Darwin_arm64.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 14151042,
       "digest": "sha256:649a9803d32d24a31642f4af2bbf4226f53ae3e66ddc5ba3c373e642de36c1dd",
-      "download_count": 184,
+      "download_count": 200,
       "created_at": "2026-12-15T13:54:27Z",
       "updated_at": "2026-12-15T13:54:28Z",
       "browser_download_url": "https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Darwin_x86_64.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 12426260,
       "digest": "sha256:fbc3b2cd37ada3938ac6c7ad6e797d36a1c6e70ec5a6eda633536d8e06c83cc4",
-      "download_count": 207,
+      "download_count": 229,
       "created_at": "2026-12-15T13:54:26Z",
       "updated_at": "2026-12-15T13:54:27Z",
       "browser_download_url": "https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Linux_arm64.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 12984214,
       "digest": "sha256:6b42860845c93324679f69e294434e95cecad3a69568234858fc99d83ebb3211",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-15T13:54:27Z",
       "updated_at": "2026-12-15T13:54:28Z",
       "browser_download_url": "https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Linux_i386.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 13809264,
       "digest": "sha256:2ef517e70f5a9cfc5479f2ad1e0a81616c1b2353f60104332a59d8a7fffdfac9",
-      "download_count": 241,
+      "download_count": 283,
       "created_at": "2026-12-15T13:54:25Z",
       "updated_at": "2026-12-15T13:54:26Z",
       "browser_download_url": "https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Linux_x86_64.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 13603071,
       "digest": "sha256:47f00e6e5eeb84b982922c46fd7e7a9184f56912d94b3f46db36ccaf97fd5a51",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-15T13:54:25Z",
       "updated_at": "2026-12-15T13:54:26Z",
       "browser_download_url": "https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Windows_i386.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 14186299,
       "digest": "sha256:e2f8c724cda00032053bfbffbc87f73a209d40180c8e7ba01124a8fddadc7240",
-      "download_count": 187,
+      "download_count": 203,
       "created_at": "2026-12-15T13:54:27Z",
       "updated_at": "2026-12-15T13:54:28Z",
       "browser_download_url": "https://github.com/ko-build/ko/releases/download/v0.19.2/ko_Windows_x86_64.tar.gz"
