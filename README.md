@@ -38,22 +38,22 @@ Total: **12,243** lines of code across **115** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,614 · **Forks**: 473 · **Open issues**: 439 · **Contributors**: 125
+- **Stars**: 8,615 · **Forks**: 475 · **Open issues**: 439 · **Contributors**: 125
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 1067 · **Open PRs**: 20 · **Closed issues**: 403 · **Open issues**: 36 · **Commits**: 1485
+- **Releases**: 41 · **Merged PRs**: 1067 · **Open PRs**: 22 · **Closed issues**: 403 · **Open issues**: 36 · **Commits**: 1485
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 22 | 9 | 6 | 1 | 32 |
-| last60d | 2026-10-28 | 1 | 27 | 11 | 9 | 1 | 37 |
-| 90d | 2026-09-28 | 1 | 35 | 15 | 10 | 1 | 49 |
-| last180d | 2026-06-30 | 1 | 54 | 16 | 14 | 1 | 73 |
-| 360d | 2026-01-01 | 3 | 119 | 16 | 22 | 1 | 152 |
-| last720d | 2025-01-06 | 5 | 185 | 17 | 45 | 1 | 283 |
+| 30d | 2026-11-28 | 1 | 22 | 11 | 6 | 1 | 16 |
+| last60d | 2026-10-29 | 1 | 27 | 13 | 9 | 1 | 37 |
+| 90d | 2026-09-29 | 1 | 35 | 17 | 10 | 1 | 48 |
+| last180d | 2026-07-01 | 1 | 54 | 18 | 14 | 1 | 68 |
+| 360d | 2026-01-02 | 3 | 119 | 18 | 22 | 1 | 152 |
+| last720d | 2025-01-07 | 5 | 184 | 19 | 45 | 1 | 283 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for ko lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:29:08Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:28:12Z._
