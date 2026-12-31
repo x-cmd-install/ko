@@ -14,11 +14,11 @@ x install ko
 
 ## Code insight
 
-Total: **12,243** lines of code across **115** files in the top 5 languages.
+Total: **12,292** lines of code across **115** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 11,278 | 2,500 | 1,749 | 100 |
+| Go | 11,327 | 2,505 | 1,755 | 100 |
 | Svg | 742 | 1 | 1 | 4 |
 | Sh | 115 | 72 | 47 | 5 |
 | Yaml | 98 | 29 | 7 | 4 |
@@ -33,27 +33,27 @@ Total: **12,243** lines of code across **115** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.19.2` (2026-12-15)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-30
 - **Assets in release**: 25
 
 ## Popularity
 
-- **Stars**: 8,616 · **Forks**: 482 · **Open issues**: 440 · **Contributors**: 125
+- **Stars**: 8,616 · **Forks**: 483 · **Open issues**: 440 · **Contributors**: 125
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 1067 · **Open PRs**: 28 · **Closed issues**: 403 · **Open issues**: 37 · **Commits**: 1485
+- **Releases**: 41 · **Merged PRs**: 1068 · **Open PRs**: 27 · **Closed issues**: 403 · **Open issues**: 37 · **Commits**: 1488
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 19 | 17 | 6 | 2 | 16 |
-| last60d | 2026-10-31 | 1 | 27 | 19 | 8 | 2 | 37 |
-| 90d | 2026-10-01 | 1 | 34 | 23 | 9 | 2 | 48 |
-| last180d | 2026-07-03 | 1 | 53 | 24 | 14 | 2 | 68 |
-| 360d | 2026-01-04 | 3 | 119 | 24 | 22 | 2 | 152 |
-| last720d | 2025-01-09 | 5 | 184 | 25 | 45 | 2 | 281 |
+| 30d | 2026-12-01 | 1 | 19 | 16 | 5 | 2 | 19 |
+| last60d | 2026-11-01 | 1 | 28 | 18 | 8 | 2 | 40 |
+| 90d | 2026-10-02 | 1 | 35 | 22 | 9 | 2 | 51 |
+| last180d | 2026-07-04 | 1 | 54 | 23 | 14 | 2 | 71 |
+| 360d | 2026-01-05 | 3 | 120 | 23 | 22 | 2 | 155 |
+| last720d | 2025-01-10 | 5 | 185 | 24 | 45 | 2 | 284 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for ko lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:13:18Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:15:19Z._
